@@ -1,6 +1,6 @@
 
-# Jsonic
-The aim of Jsonic is to use Reflection.Emit to create optimized json parsers/serializers at runtime.
+# Jsonics
+The aim of Jsonics is to use Reflection.Emit to create optimized json parsers/serializers at runtime.
 
 ## usage
     //create an optimized Json converter for type Person
